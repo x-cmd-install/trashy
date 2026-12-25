@@ -1,4 +1,30 @@
 - repo: aur
+  srcname: trashy
+  binname: trashy
+  visiblename: trashy
+  version: 2.0.0
+  origversion: 2.0.0-2
+  status: outdated
+  summary: a cli system trash manager, alternative to rm and trash-cli
+  maintainers:
+    - kokakiwi@aur
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: aur
+  srcname: trashy-bin
+  binname: trashy-bin
+  visiblename: trashy-bin
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: outdated
+  summary: a cli system trash manager, alternative to rm and trash-cli
+  maintainers:
+    - div2000@aur
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: aur
   srcname: trashy-git
   binname: trashy-git
   visiblename: trashy-git
@@ -108,7 +134,7 @@
     - klaatu@member.fsf.org
   categories:
     - system
-- repo: aur
+- repo: vaur
   srcname: trashy
   binname: trashy
   visiblename: trashy
@@ -121,7 +147,7 @@
   licenses:
     - Apache-2.0
     - MIT
-- repo: aur
+- repo: vaur
   srcname: trashy-bin
   binname: trashy-bin
   visiblename: trashy-bin
@@ -133,4 +159,17 @@
     - div2000@aur
   licenses:
     - Apache-2.0
+    - MIT
+- repo: vaur
+  srcname: trashy-git
+  binname: trashy-git
+  visiblename: trashy-git
+  version: 1.0.3.r47.8621895
+  origversion: 1.0.3.r47.8621895-1
+  status: rolling
+  summary: a cli system trash manager, alternative to rm and trash-cli
+  maintainers:
+    - hisbaan@aur
+  licenses:
+    - Apache
     - MIT
